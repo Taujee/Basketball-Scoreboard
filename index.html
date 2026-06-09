@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="mainContainer">
+        <div class="container">
+
+            <div class="homeContainer">
+                <h1 class="team" id="homeTeam">Home</h1>
+                <div class="scoreContainer" id="homeScore">
+                    00
+                </div>
+                <div class="scoreIncrement">
+                    <span class="incrementBtn" onclick="homeplus1()">+1</span>
+                    <span class="incrementBtn" onclick="homeplus2()">+2</span>
+                    <span class="incrementBtn" onclick="homeplus3()">+3</span>
+                </div>
+            </div>
+            <div>
+                <h1 class="team" id="guestTeam">Guest</h1>
+                <div class="scoreContainer" id="guestScore">
+                    00
+                </div>
+                <div class="scoreIncrement">
+                    <span class="incrementBtn" onclick="guestplus1()">+1</span>
+                    <span class="incrementBtn" onclick="guestplus2()">+2</span>
+                    <span class="incrementBtn" onclick="guestplus3()">+3</span>
+                </div>
+            </div>
+        </div>
+        <button id="resetBtn" onclick="reset()">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
